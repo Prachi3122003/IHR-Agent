@@ -1,0 +1,5 @@
+- [ ] Fix imports in app_crewai_multi.py (correct LiteLLM import)
+- [ ] Redefine agents with proper parameters (role, goal, backstory, llm)
+- [ ] Update response generation logic to use Crew and Task instead of run_task
+- [ ] Install dependencies from requirements.txt
+- [ ] Run the Streamlit app with streamlit run app_crewai_multi.py
